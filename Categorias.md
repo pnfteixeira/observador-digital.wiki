@@ -1,4 +1,4 @@
-* [Homepage](https://observadordigital.com/)
+* [Página inicial](https://observadordigital.com/)
 * [Android](https://observadordigital.com/android/)
 * [Facebook](https://observadordigital.com/facebook/)
 * [Google](https://observadordigital.com/google/)
