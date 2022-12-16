@@ -2,7 +2,7 @@
 * [Android](https://observadordigital.com/android/)
 * [Facebook](https://observadordigital.com/facebook/)
 * [Google](https://observadordigital.com/google/)
-* Instabridge](https://observadordigital.com/instabridge/)
+* [Instabridge](https://observadordigital.com/instabridge/)
 * [Instagram](https://observadordigital.com/instagram/)
 * [iPhone](https://observadordigital.com/iphone/)
 * [Kwai](https://observadordigital.com/kwai/)
